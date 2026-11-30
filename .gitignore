@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+*.log
+*.lock
+__pycache__/
+*.pyc
+work/workbuddy-bench/
+work/desktop-runs/
+work/desktop-grading/
+outputs/desktop-scores/
+outputs/workbuddy-desktop-batch/manifest*.json
+outputs/workbuddy-desktop-batch/state.json
+outputs/workbuddy-desktop-batch/records/
+outputs/workbuddy-desktop-batch/history/
